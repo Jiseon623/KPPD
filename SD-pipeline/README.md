@@ -93,3 +93,10 @@ python  09_gene_cn_hap.py dist         # optional plot
   kept as-is; `JOBS` / `SEDEF_THREADS` in `config.sh` cover the main ones.
 - Phase 7 (ORF analysis) operates on a manually chosen set of high-copy-number
   genes; review and adjust the gene list before running it.
+
+## Citation and method adaptation
+
+Parts of this workflow were developed based on methodological concepts described in:
+
+Vollger, Mitchell R., et al. "Segmental duplications and their variation in a complete human genome." Science 376.6588 (2022): eabj6965.
+Jeong, Hyeonsoo, et al. "Structural polymorphism and diversity of human segmental duplications." Nature genetics 57.2 (2025): 390-401.
