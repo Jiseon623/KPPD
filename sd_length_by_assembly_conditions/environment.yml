@@ -1,0 +1,24 @@
+# mamba env create -f environment.yml
+# mamba activate sd_diff
+#
+# Python 쪽은 sd_diff.py (interval 연산은 numpy로 직접 구현 → bedtools 없이도 동작),
+# R 쪽은 plot_karyotype.R (karyoploteR) 용.
+# bedtools는 이후 gap/repeat annotation 분석(closest, shuffle 등)에 쓰려고 미리 넣어둠.
+name: sd_diff
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - bedtools
+  - r-base=4.4
+  - r-optparse
+  - r-ggplot2
+  - bioconductor-karyoploter=1.32.0   # Bioconductor 3.20 (R 4.4)
+  - bioconductor-genomicranges
+  - bioconductor-rtracklayer
+  - bioconductor-regioner
